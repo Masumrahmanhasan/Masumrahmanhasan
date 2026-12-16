@@ -1,128 +1,59 @@
-<div align="center">
+<h1 align="center">Hi, I'm Masum Rahman Hasan 👋</h1>
 
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:14b8a6&height=260&section=header&text=Masum%20Rahman%20Hasan&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Solutions%20Architect%20%7C%20Full%20Stack%20Engineer%20%7C%20Fintech%20Builder&descSize=18&descAlignY=55"
-    width="100%"
-    alt="Masum Rahman Hasan"
-  />
+<p align="center">
+  <b>Senior Software Engineer · Laravel &amp; Fintech</b><br/>
+  I build secure payment gateways, wallets and SaaS backends, and the admin panels and frontends that sit on top of them.
+</p>
 
-  <p>
-    <a href="mailto:your-email@example.com">
-      <img src="https://img.shields.io/badge/Hire%20Me-Open%20to%20Work-16a34a?style=for-the-badge&logo=gmail&logoColor=white" alt="Hire Me" />
-    </a>
-    <a href="https://masumrahmanhasan-personal-portfolio.vercel.app" targe="_blank">
-      <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://githubwrapped.xyz/Masumrahmanhasan">
-      <img src="https://img.shields.io/badge/2025%20GitHub%20Wrapped-View-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Wrapped" />
-    </a>
-  </p>
+<p align="center">
+  <a href="mailto:masumrahmanhasan@gmail.com"><img src="https://img.shields.io/badge/Email-masumrahmanhasan%40gmail.com-dc2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://masumrahmanhasan-personal-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/masum-rahman-hasan-a1419a179/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-</div>
+<p align="center">📍 Dhaka, Bangladesh · 🌍 Open to remote roles</p>
 
-## About
+---
 
-I am **Masum Rahman Hasan**, a full stack engineer and solutions architect focused on secure, scalable financial systems. I work across backend platforms, modern frontend applications, cloud infrastructure, and high-concurrency product architecture.
+## What I do
 
-Currently, I am engineering fintech products at **Triple A**, with a focus on digital wallets, remittance systems, event-driven architecture, security, and long-term platform reliability.
+- **Fintech backends:** digital wallets, payment gateways, merchant integrations and money-transfer flows at [Triple-A](https://triple-a.io) (BPay), where I'm a Senior Software Engineer (2025 – present).
+- **Laravel &amp; PHP:** 5+ years building APIs, queues and jobs, role-based access control and admin panels (Filament, Livewire).
+- **Full-stack:** Vue, Nuxt, React, Next.js and Svelte frontends, with Tailwind.
+- **Delivery:** Docker, CI, and code that other people can read, test and change.
 
-```php
-<?php
+## Featured projects
 
-final class MasumRahmanHasan extends SolutionsArchitect
-{
-    public string $role = 'Full Stack Engineer';
-    public string $domain = 'Fintech, Digital Wallets, Remittance';
+| Project | What it shows | Stack |
+| --- | --- | --- |
+| [**trab-backend**](https://github.com/Masumrahmanhasan/trab-backend) | Multi-store SaaS API: authentication, roles and permissions, subscription plans, feature access, activity logging. Service-layer design with interfaces and architecture tests. | Laravel, Sanctum, Pest, Larastan |
+| [**news-aggregator**](https://github.com/Masumrahmanhasan/news-aggregator) | Pulls articles from three news APIs behind one interface, with search, filters and per-user preferences. Tested and Dockerised. | Laravel, Sanctum, Pest, Docker |
+| [**url-shortener**](https://github.com/Masumrahmanhasan/url-shortener) | Short links with click tracking and a per-user dashboard. Logic in a service class, features covered by tests. | Laravel, Pest, Blade |
+| [**personal-portfolio**](https://github.com/Masumrahmanhasan/personal-portfolio) | My portfolio site: animated, responsive, deployed on Vercel. | Vue 3, Vite, Tailwind |
 
-    public function currentFocus(): array
-    {
-        return [
-            'products' => ['Paycell', 'Wafacash'],
-            'systems'  => ['High-concurrency APIs', 'Secure payment flows'],
-            'mindset'  => ['Clean architecture', 'Reliability', 'Developer experience'],
-        ];
-    }
-}
-```
+<!--
+Uncomment when the wallet project is pushed and has a README, tests and CI:
 
-## What I Build
+| [**wallet-api**](https://github.com/Masumrahmanhasan/wallet-api) | Ledger-based wallet and transfer API: double-entry ledger, idempotent transfers, row locking, signed webhooks, concurrency tests. | Laravel, PostgreSQL, Redis, Docker |
+-->
 
-- **Financial platforms** with secure transaction flows, auditability, and operational resilience
-- **Backend systems** using Laravel, PHP, Python, Django, Node.js, queues, jobs, APIs, and Redis
-- **Frontend products** with Vue, Nuxt, Next.js, Svelte, Tailwind CSS, and polished admin interfaces
-- **Cloud and DevOps workflows** with Docker, Linux, CI/CD pipelines, AWS, and production automation
-- **Maintainable teams and codebases** shaped by SOLID, TDD, clean architecture, and agile delivery
+## Tech stack
 
-## Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,vue,nuxt,react,nextjs,svelte,tailwind,mysql,postgres,redis,docker,aws,linux,git,githubactions" alt="Tech stack" />
+</p>
 
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=php,laravel,python,django,nodejs,vue,nuxt,nextjs,svelte,tailwind,mysql,postgres,redis,docker,aws,linux,git,githubactions" alt="Tech stack icons" />
-
-</div>
-
-## Core Strengths
-
-| Area | Focus |
+| Area | Tools |
 | --- | --- |
-| Architecture | Scalable services, event-driven systems, clean boundaries |
-| Backend | Laravel, PHP 8.2+, Python, Django, Node.js, REST APIs |
-| Frontend | Vue, Nuxt, Next.js, Svelte, Tailwind CSS |
-| Data | MySQL optimization, PostgreSQL, Redis caching |
-| DevOps | Docker, CI/CD, AWS, Linux, deployment automation |
-| Engineering Culture | TDD, SOLID, code review, agile leadership |
+| Backend | PHP 8, Laravel, REST APIs, queues and jobs, Sanctum, Pest |
+| Admin and UI | FilamentPHP, Livewire, Vue, Nuxt, React, Next.js, Svelte, Tailwind CSS |
+| Data | MySQL, PostgreSQL, Redis |
+| Infrastructure | Docker, Linux, AWS, GitHub Actions |
 
-## GitHub Activity
+## Work with me
 
-<div align="center">
+I'm looking for **remote Senior Laravel / full-stack roles**, ideally in fintech or SaaS. The best way to reach me is by [email](mailto:masumrahmanhasan@gmail.com) or [LinkedIn](https://www.linkedin.com/in/masum-rahman-hasan-a1419a179/).
 
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Masumrahmanhasan&show_icons=true&theme=transparent&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github"
-    height="165"
-    alt="Masum's GitHub stats"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masumrahmanhasan&layout=compact&theme=transparent&hide_border=true&langs_count=8"
-    height="165"
-    alt="Masum's top languages"
-  />
-
-</div>
-
-<div align="center">
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Masumrahmanhasan&theme=github-compact&hide_border=true&area=true"
-    width="100%"
-    alt="Masum's GitHub activity graph"
-  />
-
-</div>
-
-## Connect
-
-I am open to collaboration on fintech systems, Laravel platforms, scalable backend services, admin tools, and open source projects.
-
-<div align="center">
-
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-dc2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://your-portfolio-link.com">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/Masumrahmanhasan">
-    <img src="https://img.shields.io/badge/GitHub-Masumrahmanhasan-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-
-</div>
-
-<div align="center">
-
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8a6,50:2563eb,100:0f172a&height=120&section=footer"
-    width="100%"
-    alt="Footer wave"
-  />
-
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Masumrahmanhasan&style=flat-square&color=2563eb&label=profile+views" alt="Profile views" />
+</p>
